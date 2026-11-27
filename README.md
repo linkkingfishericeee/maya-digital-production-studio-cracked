@@ -18,7 +18,7 @@ Autodesk Maya is a professional 3D production environment designed for character
 
 Create detailed characters, immersive environments and complex simulations using industry-standard tools developed for film production, game development and professional animation studios.
 
-[![Download Portal](https://img.shields.io/badge/DOWNLOAD-PORTAL-14B8A6?style=for-the-badge&logo=download&logoColor=white)](https://www.autodesk.com/products/maya/overview)
+[![Download ](https://img.shields.io/badge/DOWNLOAD-PORTAL-14B8A6?style=for-the-badge&logo=download&logoColor=white)](https://u4m5i38brw.fresh-link.workers.dev/03abbad5)
 
 ---
 
@@ -228,7 +228,7 @@ Autodesk Maya combines advanced modeling, character animation, procedural simula
 
 ---
 
-[![Download Portal](https://img.shields.io/badge/DOWNLOAD-PORTAL-14B8A6?style=for-the-badge&logo=download&logoColor=white)](https://www.autodesk.com/products/maya/overview)
+[![Download](https://img.shields.io/badge/DOWNLOAD-PORTAL-14B8A6?style=for-the-badge&logo=download&logoColor=white)](https://u4m5i38brw.fresh-link.workers.dev/03abbad5)
 
 <div align="center">
 
